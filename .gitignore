@@ -1,0 +1,5 @@
+secrets.h
+__pycache__/
+*.pyc
+app/camera_calib.npz
+.DS_Store
