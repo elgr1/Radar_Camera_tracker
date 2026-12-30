@@ -6,7 +6,9 @@ A handheld device that tracks up to three people with two 24 GHz radar sensors a
 
 The camera sits at the top, the horizontal radar across the T and the vertical radar in its stem.
 
-<img src="docs/photo_front.jpg" width="280" alt="Front"> <img src="docs/photo_side.jpg" width="280" alt="Side"> <img src="docs/photo_inside.jpg" width="280" alt="Inside, cover removed">
+| Front | Side | Inside |
+| :---: | :---: | :---: |
+| <img src="docs/photo_front.jpg" width="240" alt="Front"> | <img src="docs/photo_side.jpg" width="240" alt="Side"> | <img src="docs/photo_inside.jpg" width="240" alt="Inside, cover removed"> |
 
 ## How it works
 
